@@ -1,0 +1,39 @@
+{
+    "NumberofEmployees": 4,
+    "Employees": [
+        {
+            "EmployeeId": "MaTah",
+            "EmployeeSkills": [
+                "Operator",
+                "FlightDirector"],
+            "EmployeeUnavailableDates" : "2025-03-11",
+            "EmployeeUndesiredDates" : "2025-03-02",
+            "EmployeeDesiredDates" : "2025-03-03"
+        },
+
+        {
+            "EmployeeId": "Atin",
+            "EmployeeSkills": [
+                "Operator",
+                "FlightDirector"],
+            "EmployeeUnavailableDates" : "2025-03-30",
+            "EmployeeUndesiredDates" : "2025-03-15",
+            "EmployeeDesiredDates" : "2025-03-02"
+        },
+        {
+            "EmployeeId": "Tim",
+            "EmployeeSkills": "Operator",
+            "EmployeeUnavailableDates" : "2025-03-02",
+            "EmployeeUndesiredDates" : "2025-03-03",
+            "EmployeeDesiredDates" : "2025-03-15"
+        },
+        {
+            "EmployeeId": "Sharon",
+            "EmployeeSkills": "Operator",
+            "EmployeeUnavailableDates" : "2025-03-12",
+            "EmployeeUndesiredDates" : "2025-03-05",
+            "EmployeeDesiredDates" : "2025-03-06"
+        }
+        
+    ]
+}
