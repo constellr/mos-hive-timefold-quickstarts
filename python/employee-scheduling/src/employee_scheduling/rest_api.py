@@ -18,8 +18,8 @@ async def demo_data_list() -> list[DemoData]:
 
 @app.get("/demo-data/{dataset_id}",  response_model_exclude_none=True)
 async def get_demo_data(dataset_id: str) -> EmployeeSchedule:
-    demo_data = getattr(DemoData, dataset_id)
-    return generate_demo_data(demo_data)
+    #demo_data = getattr(DemoData, dataset_id)
+    return generate_demo_data()
 
 
 @app.get("/schedules/{problem_id}",  response_model_exclude_none=True)

@@ -1,39 +1,42 @@
 {
-    "NumberofEmployees": 4,
+    "NumberofEmployees": 5,
     "Employees": [
         {
-            "EmployeeId": "MaTah",
-            "EmployeeSkills": [
-                "Operator",
-                "FlightDirector"],
-            "EmployeeUnavailableDates" : "2025-03-11",
-            "EmployeeUndesiredDates" : "2025-03-02",
-            "EmployeeDesiredDates" : "2025-03-03"
-        },
-
-        {
-            "EmployeeId": "Atin",
-            "EmployeeSkills": [
-                "Operator",
-                "FlightDirector"],
-            "EmployeeUnavailableDates" : "2025-03-30",
-            "EmployeeUndesiredDates" : "2025-03-15",
-            "EmployeeDesiredDates" : "2025-03-02"
-        },
-        {
             "EmployeeId": "Tim",
-            "EmployeeSkills": "Operator",
-            "EmployeeUnavailableDates" : "2025-03-02",
-            "EmployeeUndesiredDates" : "2025-03-03",
-            "EmployeeDesiredDates" : "2025-03-15"
+            "EmployeeSkills": ["Operator"],
+            "EmployeeUnavailableDates" : ["2025-03-20","2025-03-25","2025-03-27","2025-04-03","2025-04-10"],
+            "EmployeeUndesiredDates" : [],
+            "EmployeeDesiredDates" : []
         },
         {
             "EmployeeId": "Sharon",
-            "EmployeeSkills": "Operator",
-            "EmployeeUnavailableDates" : "2025-03-12",
-            "EmployeeUndesiredDates" : "2025-03-05",
-            "EmployeeDesiredDates" : "2025-03-06"
+            "EmployeeSkills": ["Operator"],
+            "EmployeeUnavailableDates" : [ ],
+            "EmployeeUndesiredDates" : ["2025-03-18"],
+            "EmployeeDesiredDates" : []
+        },
+        {
+            "EmployeeId": "Thomas",
+            "EmployeeSkills": ["Flight_Director"],
+            "EmployeeUnavailableDates" : ["2025-03-28", "2025-03-31"],
+            "EmployeeUndesiredDates" : ["2025-03-21", "2025-03-24", "2025-04-04", "2025-04-07", "2025-04-11", "2025-04-14", "2025-04-15"],
+            "EmployeeDesiredDates" : []
+        },
+        {
+            "EmployeeId": "Alexander",
+            "EmployeeSkills": ["Flight_Director","Operator"],
+            "EmployeeUnavailableDates" : ["2025-03-31", "2025-04-04"],
+            "EmployeeUndesiredDates" : ["2025-03-21","2025-03-28"],
+            "EmployeeDesiredDates" : []
+        },
+        {
+            "EmployeeId": "Mahsa",
+            "EmployeeSkills": ["Flight_Director"],
+            "EmployeeUnavailableDates" : ["2025-03-20", "2025-03-21", "2025-03-24", "2025-04-09", "2025-04-10", "2025-04-11"],
+            "EmployeeUndesiredDates" : [],
+            "EmployeeDesiredDates" : []
         }
+        
         
     ]
 }
